@@ -1,6 +1,6 @@
 # Welcome to the Diamond wiki! - digital crypto currency for store wealth.
 
-![image](https://diamond-info.github.io/dmd/1.png)
+![image](https://bit.diamonds/app/img/promo/banner_simple.png)
 
 Project source code and versions for different operating systems is located here:
 
