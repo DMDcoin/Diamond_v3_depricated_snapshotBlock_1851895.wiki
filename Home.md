@@ -43,16 +43,16 @@ The DMD system was launched in 2013 and this coin is a digital time-tested asset
 
 ### Social networks and information
 
-1. https://bit.diamonds/Official website
-1. https://github.com/DMDcoin/DiamondWallet and source code
+1. https://bit.diamonds/ Official website
+1. https://github.com/DMDcoin/Diamond Wallet and source code
 1. https://www.facebook.com/dmdcoinSocial network Facebook
-1. https://twitter.com/CryptonitDMDOfficial account in the Twitter
-1. https://www.reddit.com/r/dmdReddit news
-1. https://cryptocointalk.com/topic/2228-diamond-dmd-information/Cryptocointalk forum
-1. https://bitcointalk.org/index.php?topic=580725.0Bitcointalk Forum
-1. https://bit.diamonds/contact.php#Slack Channel
-1. http://bit.diamonds/communityCommunity Forum
-1. https://dmddiamond.wufoo.com/forms/subscribe-to-dmd-diamond-newsletter/Subscribe to DMD Newsletter
+1. https://twitter.com/CryptonitDMD Official account in the Twitter
+1. https://www.reddit.com/r/dmd Reddit news
+1. https://cryptocointalk.com/topic/2228-diamond-dmd-information/ Cryptocointalk forum
+1. https://bitcointalk.org/index.php?topic=580725.0 Bitcointalk Forum
+1. https://bit.diamonds/contact.php #request Slack Channel invite
+1. http://bit.diamonds/community Community Forum
+1. https://dmddiamond.wufoo.com/forms/subscribe-to-dmd-diamond-newsletter/ Subscribe to DMD Newsletter
 1. https://cryptocurrencytalk.com/topic/2228-ann-%C2%A4-dmd-diamond-30-scarce-%C2%A4-valuable-%C2%A4-secure-pos-30-masternodes-65/ bits.media
 1. https://diamond-info.github.io/ page with Answers and Questions
 1. http://paperwallet.bit.diamonds/ Paper Wallet
@@ -60,24 +60,24 @@ The DMD system was launched in 2013 and this coin is a digital time-tested asset
 
 ### Official channels for communication
 
-1. https://bit.diamonds/Official website
-1. https://bit.diamonds/contact.php#Slack Channel
-1. https://bitcointalk.org/index.php?topic=580725.0Bitcointalk Forum
-1. http://bit.diamonds/communityCommunity Forum
+1. https://bit.diamonds/ Official website
+1. https://bit.diamonds/contact.php #Slack Channel
+1. https://bitcointalk.org/index.php?topic=580725.0 Bitcointalk Forum
+1. http://bit.diamonds/community Community Forum
 
 ### Other links
 
-1. https://bit.diamonds/DMD_WP_1.0.pdfDMD Diamond 3.0 WHITE PAPER  Read
-1. http://bit.diamonds/how_transition_short.pdfDMD 2.0 to 3.0 Transition Guide  Important!
-1. https://bit.diamonds/app/dnl/Diamond_Masternode_Setup_Guides.zipA pack of 5 Diamond Masternode Setup Guides  Setting
-1. https://dmdmn.miningfield.com/Shared Masternodes + Hosting by MiningField  service
-1. https://node-vps.com/web/Masternodes Hosting by node-vps.com  service
-1. https://cloudmining.bit.diamonds/Diamond Cloud Mining  service
-1. https://github.com/DMDcoin/Diamond/releasesWallet for Windows  Wallet
-1. https://github.com/DMDcoin/Diamond/releases/download/3.0.0.13/DMD-Qt.dmgWallet for Mac (community compiled)  Wallet
-1. https://github.com/DMDcoin/Diamond/releasesWallet for Linux  Wallet
-1. https://github.com/DMDcoin/DiamondSource Code / Unix  Wallet
+1. https://bit.diamonds/DMD_WP_1.0.pdf DMD Diamond 3.0 WHITE PAPER  Read
+1. http://bit.diamonds/how_transition_short.pdf DMD 2.0 to 3.0 Transition Guide  Important!
+1. https://bit.diamonds/app/dnl/Diamond_Masternode_Setup_Guides.zip A pack of 5 Diamond Masternode Setup Guides  Setting
+1. https://dmdmn.miningfield.com/ Shared Masternodes + Hosting by MiningField  service
+1. https://node-vps.com/web/ Masternodes Hosting by node-vps.com  service
+1. https://cloudmining.bit.diamonds/ Diamond Cloud Mining  service
+1. https://github.com/DMDcoin/Diamond/releases Wallet for Windows  Wallet
+1. https://github.com/DMDcoin/Diamond/releases/download/3.0.0.13/DMD-Qt.dmg Wallet for Mac (community compiled)  Wallet
+1. https://github.com/DMDcoin/Diamond/releases Wallet for Linux  Wallet
+1. https://github.com/DMDcoin/Diamond Source Code / Unix  Wallet
 
 
-* E-mail technical support contact@bit.diamonds, available 24 hours a day and 365 days a year.
+* E-mail technical support contact@bit.diamonds , available 24 hours a day and 365 days a year.
 
